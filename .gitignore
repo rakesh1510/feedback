@@ -1,0 +1,5 @@
+.env
+storage/logs/*
+public/uploads/*
+vendor/
+node_modules/
